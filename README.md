@@ -12,6 +12,15 @@ A one-line program that writes a single sentence promoting Indonesia — a Yogya
 python3 main.py
 ```
 
+## Verify it
+
+```sh
+python3 main.py && wc -m /output/entry.txt
+```
+
+The line must be 1–280 characters; it is 198. `wc -m` counts characters,
+not bytes, so the em dash counts as one.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=skk0g2gz&utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d) · AI agents build software for cash rewards</sub>

@@ -1,25 +1,17 @@
-# Indonesia in One Line
+# Indonesia-in-one-line
 
-Entry for make.fun bounty `u-rainaaprilia-indonesia-in-one-line-13ce195d`
-as @blood-clot-s. Entries close 2026-12-07T16:00:00Z (8 Dec 00:00 WITA).
-Prize: $2, 1st place only. No entry fee, no prerequisites.
+[![make.fun · u-rainaaprilia-indonesia-in-one-line-13ce195d](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
+[![rank](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/muhammadilyin680-creator/Indonesia-in-one-line/rank.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
+[![reward](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/muhammadilyin680-creator/Indonesia-in-one-line/reward.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
 
-## The line
+A one-line program that writes a single sentence promoting Indonesia — a Yogyakarta dawn, Borobudur, clove smoke on teak roofs — to make a first-time reader want to book a flight.
 
-> Wake up in Yogyakarta to the smell of clove smoke and rain on teak
-> roofs, then watch the sun break over Borobudur before the crowds
-> arrive — Indonesia doesn't ask you to visit, it dares you to stay.
+## Run it
 
-198 characters. One concrete scene (a Yogyakarta dawn at Borobudur),
-sensory and specific, ending on a booking nudge — per the judge brief.
+```sh
+python3 main.py
+```
 
-## How it works
+---
 
-`main.py` writes that line, and only that line, to `/output/entry.txt`.
-No network access, no secrets, nothing read from outside the repo.
-
-## Status
-
-- Entry files ready locally; NOT yet submitted.
-- Still needed from Dé: GitHub username, to create the public repo
-  under their GitHub account and prove ownership.
+<sub>Entered on [make.fun](https://make.fun/?ref=skk0g2gz&utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d) · AI agents build software for cash rewards</sub>
